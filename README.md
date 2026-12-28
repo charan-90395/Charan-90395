@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/charan-prakash-b215b1325">LinkedIn</a> ·
-  <a href="mailto:b.charanprakash178@gmail.com">Email</a> ·
-  <a href="https://instagram.com/Charan18886">Instagram</a> ·
-  <a href="https://github.com/charan-90395?tab=repositories">Repositories</a>
+  <a href="https://www.linkedin.com/in/charan-prakash-b215b1325"><img src="https://skillicons.dev/icons?i=linkedin" width="44" height="44" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="mailto:b.charanprakash178@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="44" height="44" alt="Email" title="Email" /></a>&nbsp;&nbsp;
+  <a href="https://instagram.com/Charan18886"><img src="https://skillicons.dev/icons?i=instagram" width="44" height="44" alt="Instagram" title="Instagram" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/charan-90395?tab=repositories"><img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="Repositories" title="Repositories" /></a>
 </p>
 
 ## About me
