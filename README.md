@@ -15,7 +15,7 @@
 
 ## About me
 
-Final-year Computing & Data Science student at Sai University, minoring in Economics.  
+Final-year Computing & Data Science student at Sai University.  
 Former LiDAR SLAM research intern at IIT Bhubaneswar (2026).
 
 I build practical AI systems across machine learning, LLM agents and edge AI.
